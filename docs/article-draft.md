@@ -3,7 +3,7 @@
 **Category:** Workplace Efficiency (#workplace-efficiency)
 **Live app:** https://main.d14vhjfhng46u7.amplifyapp.com
 **Source code:** https://github.com/haigou990706-gif/leasesplit (MIT)
-**Demo video:** [to be added — under 3 minutes, public on YouTube/Vimeo/Facebook Video/Youku]
+**Demo video:** https://www.youtube.com/watch?v=w6m9TRzbxnE
 
 ## What LeaseSplit does
 
