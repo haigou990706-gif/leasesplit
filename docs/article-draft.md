@@ -15,7 +15,7 @@ The one thing LeaseSplit does send to AWS is an anonymous integer: how many cont
 
 ## The problem, and why it matters
 
-LeaseSplit was born from one real afternoon. On December 8, 2026, I spent the day helping a property-management worker in Jiangsu, China, process signed lease contracts for an apartment complex. By evening we had split **128 contracts into 256 PDFs**, each pair filed under its contract number, with a manifest and a report of **37 serial numbers missing** from the range — gaps the manager needed to chase in their system.
+LeaseSplit was born from one real afternoon. One day last December, I spent the day helping a property-management worker in China process signed lease contracts for an apartment complex. By evening we had split **128 contracts into 256 PDFs**, each pair filed under its contract number, with a manifest and a report of **37 serial numbers missing** from the range — gaps the manager needed to chase in their system.
 
 Doing it by hand surfaced every annoyance this paperwork hides. The same contract had been uploaded two or three times. One "PDF" was an HTML error page saved with a .pdf extension. Two templates were in play: a standard 12-page form where attachments begin under a clear 附件一 heading, and a 5-page form where the payment schedule is simply the last page, with no attachment heading at all. And nobody could say, without checking, whether the serials ran complete.
 
